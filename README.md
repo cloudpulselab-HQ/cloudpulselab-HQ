@@ -1,7 +1,6 @@
 ## Hi there 👋
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cloudpulselab-HQ/.github/main/profile/cloudpulse-logo.png" width="180" />
-</p>
+
 
 <h1 align="center">CloudPulseLab HQ</h1>
 <p align="center"><strong>Automation • Systems • DevOps Mindset</strong></p>
